@@ -16,10 +16,10 @@ Do not distribute the skript without permission! Thanks in advance :)
 * Plugin like configuration: Configure everything from /plugins/CustomFishing folder!
 
 # 2. Dependencies
-* Skript v2.6.3
+* Skript vLatest
 * Skript-gui vLatest
 * Skript-yaml vLatest
-* SkBee v2.3-2.5 [NOTE: warnings occur in 2.3, but still usable]
+* SkBee vLatest [NOTE: warnings occur in 2.3, but still usable]
 * Skript-reflect vLatest
 
 # 3. Support
