@@ -21,6 +21,7 @@ Do not distribute the skript without permission! Thanks in advance :)
 * Skript-yaml vLatest
 * SkBee vLatest [NOTE: warnings occur in 2.3, but still usable]
 * Skript-reflect vLatest
+* WorldGuard: vLatest
 
 # 3. Support
 Join the discord for resource support.
